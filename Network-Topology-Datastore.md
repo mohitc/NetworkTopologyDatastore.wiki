@@ -4,7 +4,7 @@ The Network Topology Datastore (NTD) is an open source project to represent mult
 
 The NTD project identifies some key requirements for providing topological information which drive the software architecture for the project. 
 
-## Generic Topological Presentation 
+## Generic Topological Constructs 
 Multiple different standards have been proposed to represent topological information in multi-layer networks. The nuances of each of these standards have been developed initially with a specific technology and application scenario in mind, and while they can cover multiple technology layers, no one standard is widely used in for all technologies and deployments. The NTD project uses constructs loosely based on the ITU-T G.805 standards to represent network topologies, and a more detailed description of the topological constructs can be found here [INCLUDE LINK].   
 
 ## Storage 
