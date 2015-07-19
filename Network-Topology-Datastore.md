@@ -1,4 +1,4 @@
-# Netwok Topology Datastore
+# Network Topology Datastore
 
 The Network Topology Datastore (NTD) is an open source project to represent multi-layer telecommunication network topologies. Access to topological information is the basis for all orchestration operations in a communications network, and it is therefore imperative to have a common representation for network topologies spanning multiple network and technology layers. 
 
